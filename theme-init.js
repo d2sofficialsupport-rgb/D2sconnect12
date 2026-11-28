@@ -1,0 +1,1 @@
+(function () { try { var t = JSON.parse(localStorage.getItem('theme') || '"light"'); var d = t === 'dark' || (t === 'system' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches); document.documentElement.setAttribute('data-theme', d ? 'dark' : 'light'); } catch (e) {} })();
